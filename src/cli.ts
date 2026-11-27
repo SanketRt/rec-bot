@@ -53,7 +53,7 @@ async function cmdRecord(args: ReturnType<typeof parseArgs>): Promise<void> {
   const cfg = getConfig();
   const meetUrl = args.positional[0] ?? args.flags.url;
   if (!meetUrl) {
-    logger.error('usage: rec-bot record <meetUrl> [--title "Lecture 3"] [--max 120] [--name "ANCC Recording"]');
+    logger.error('usage: rec-bot record <meetUrl> [--title "Lecture 3"] [--max 120] [--name "Recording Bot"]');
     process.exit(2);
   }
   const session = new Session(

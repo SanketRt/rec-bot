@@ -112,7 +112,7 @@ docker compose exec rec-bot node dist/cli.js record https://meet.google.com/abc-
 ```
 
 Either way, **if the meeting isn't an org meeting, someone already in the call has
-to click "Admit"** when the bot ("ANCC Recording") knocks.
+to click "Admit"** when the bot ("Recording Bot") knocks.
 
 ## Where recordings go
 
@@ -206,3 +206,7 @@ For anything deeper, the technical guide explains every part:
 Every option is documented with its default in **[`.env.example`](.env.example)**.
 The ones you're most likely to touch: `UPLOAD_TARGET`, `SCHEDULE_SOURCE`,
 `MAX_DURATION_MIN`, `BOT_NAME`.
+
+## License
+
+[MIT](LICENSE) — free to use, change and share.

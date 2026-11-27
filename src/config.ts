@@ -39,7 +39,7 @@ const ConfigSchema = z.object({
   pulseSink: str("rec_bot_sink"),
 
   // --- Browser / identity --------------------------------------------------
-  botName: str("ANCC Recording"),
+  botName: str("Recording Bot"),
   chromeUserDataDir: str("/data/chrome-profile"),
   chromeExecutable: str(), // optional override; defaults to Playwright's Chromium
   browserChannel: str(), // e.g. "chrome" to use real Google Chrome (dodges Meet's bot block)
